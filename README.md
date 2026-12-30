@@ -7,7 +7,6 @@
   &nbsp;·&nbsp;
   Masters @ <a href="https://www.coeptech.ac.in/">COEP Technological University</a>
   &nbsp;·&nbsp;
-  Pune, India
 </p>
 
 ---
