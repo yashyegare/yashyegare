@@ -6,7 +6,7 @@
   <a href="https://www.yashyegare.me/">yashyegare.me</a>
   &nbsp;·&nbsp;
   Masters @ <a href="https://www.coeptech.ac.in/">COEP Technological University</a>
-  &nbsp;·&nbsp;
+
 </p>
 
 ---
