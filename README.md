@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://www.yashyegare.me/">yashyegare.me</a>
   &nbsp;·&nbsp;
-  M.Tech @ <a href="https://www.coeptech.ac.in/">COEP Technological University</a>
+  Masters @ <a href="https://www.coeptech.ac.in/">COEP Technological University</a>
   &nbsp;·&nbsp;
   Pune, India
 </p>
